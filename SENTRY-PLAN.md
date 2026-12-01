@@ -26,7 +26,7 @@ TypeScript + Vite + Vitest (plain web, no paid services); core logic in a DOM-fr
 Core logic lives in packages/core (pure TypeScript, no DOM); the browser UI is a thin shell over it. To wrap as a plugin, expose core via a plugin manifest (name, init(game), onTurn, onTranslate) and load it from any host that can import the ES module — e.g., a Discord bot, a VS Code extension, or another roguelike engine.
 
 ## Steps
-- [ ] 1. Scaffold project: npm init, install typescript, vite, vitest; add tsconfig.json and package.json scripts (dev, build, test)
+- [x] 1. Scaffold project: npm init, install typescript, vite, vitest; add tsconfig.json and package.json scripts (dev, build, test)
 - [ ] 2. Write core types and a minimal game state (player, floor, gold, relics) in packages/core/src/state.ts
 - [ ] 3. Implement turn loop and movement in packages/core/src/engine.ts with unit tests (vitest)
 - [ ] 4. Add localization pack loader: load languages from packages/core/src/i18n/ (JSON packs), with a fallback to English

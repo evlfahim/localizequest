@@ -1,0 +1,21 @@
+{
+  "name": "localizequest",
+  "version": "0.1.0",
+  "description": "A browser roguelike where every language/localization choice reshapes the economy, puzzles, and rewards of the run.",
+  "type": "module",
+  "main": "packages/core/src/index.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "cli": "node --experimental-strip-types packages/core/src/cli.ts"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
