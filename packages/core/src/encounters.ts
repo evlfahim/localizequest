@@ -2,8 +2,8 @@
  * Translation encounters: text snippets the player must translate.
  * Pure TypeScript, no DOM.
  */
-import type { GameState, Relic, TranslationStrategy } from './state';
-import { addRelic } from './state';
+import type { GameState, Relic, TranslationStrategy } from './state.ts';
+import { addRelic } from './state.ts';
 
 export type EncounterSource = 'sign' | 'shrine' | 'enemy';
 

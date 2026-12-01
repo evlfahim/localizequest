@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createGame, createPlayer, createFloor, addRelic, translationQuality } from './state';
+import { createGame, createPlayer, createFloor, addRelic, translationQuality } from './state.ts';
 
 describe('state', () => {
   it('creates a player with defaults', () => {

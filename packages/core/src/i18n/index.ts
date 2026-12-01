@@ -2,7 +2,7 @@
  * Localization pack loader.
  * Pure TypeScript, no DOM. JSON packs live alongside this file.
  */
-import type { LanguageCode } from '../state';
+import type { LanguageCode } from '../state.ts';
 import en from './en.json';
 import es from './es.json';
 import fr from './fr.json';

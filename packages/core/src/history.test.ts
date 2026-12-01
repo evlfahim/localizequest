@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { createGame } from './state';
-import { summarizeRun, scoreRun, loadHistory, saveRun, clearHistory, createMemoryStorage, MAX_HISTORY } from './history';
+import { createGame } from './state.ts';
+import { summarizeRun, scoreRun, loadHistory, saveRun, clearHistory, createMemoryStorage, MAX_HISTORY } from './history.ts';
 
 describe('history', () => {
   it('summarizeRun computes quality/consistency/score', () => {

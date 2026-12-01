@@ -1,11 +1,11 @@
 import { describe, it, expect } from 'vitest';
-import { createGame, translationQuality } from './state';
+import { createGame, translationQuality } from './state.ts';
 import {
   ENCOUNTERS,
   getEncounter,
   encountersForFloor,
   applyTranslation,
-} from './encounters';
+} from './encounters.ts';
 
 describe('encounters', () => {
   it('every encounter has 4 strategies and a relic on non-machine choices', () => {

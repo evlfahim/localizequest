@@ -2,8 +2,8 @@
  * Shop: relic rewards tied to translation quality and consistency.
  * Pure TypeScript, no DOM.
  */
-import type { GameState, Relic } from './state';
-import { addRelic, translationQuality, translationConsistency } from './state';
+import type { GameState, Relic } from './state.ts';
+import { addRelic, translationQuality, translationConsistency } from './state.ts';
 
 export interface ShopItem {
   id: string;

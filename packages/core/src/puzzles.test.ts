@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { createGame } from './state';
-import { getPuzzle, puzzlesForFloor, verifyPuzzle, PUZZLES } from './puzzles';
+import { createGame } from './state.ts';
+import { getPuzzle, puzzlesForFloor, verifyPuzzle, PUZZLES } from './puzzles.ts';
 
 describe('puzzles', () => {
   it('has unique ids and valid required strategies', () => {

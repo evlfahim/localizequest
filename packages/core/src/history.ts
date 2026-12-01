@@ -3,8 +3,8 @@
  * Pure TypeScript, no DOM: persistence is injected via a StorageLike interface
  * (localStorage in the browser, in-memory in headless contexts).
  */
-import type { GameState, LanguageCode } from './state';
-import { translationQuality, translationConsistency } from './state';
+import type { GameState, LanguageCode } from './state.ts';
+import { translationQuality, translationConsistency } from './state.ts';
 
 export interface RunRecord {
   id: string;

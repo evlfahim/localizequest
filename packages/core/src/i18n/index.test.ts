@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { t, loadPack, missingKeys, isSupportedLanguage, SUPPORTED_LANGUAGES } from './index';
+import { t, loadPack, missingKeys, isSupportedLanguage, SUPPORTED_LANGUAGES } from './index.ts';
 
 describe('i18n loader', () => {
   it('loads all supported packs', () => {

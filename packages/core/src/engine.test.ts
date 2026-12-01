@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { createGame } from './state';
-import { move, runTurns, tileAt, isWalkable, TILE_WALL } from './engine';
+import { createGame } from './state.ts';
+import { move, runTurns, tileAt, isWalkable, TILE_WALL } from './engine.ts';
 
 describe('engine', () => {
   it('moves the player and increments turns', () => {

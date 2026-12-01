@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { CORE_VERSION } from './index';
+import { CORE_VERSION } from './index.ts';
 
 describe('core', () => {
   it('exposes a version', () => {

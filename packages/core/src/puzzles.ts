@@ -3,8 +3,8 @@
  * The player must read an inscription and choose the register (strategy)
  * that fits its context. Pure TypeScript, no DOM.
  */
-import type { GameState, Relic, TranslationStrategy } from './state';
-import { addRelic } from './state';
+import type { GameState, Relic, TranslationStrategy } from './state.ts';
+import { addRelic } from './state.ts';
 
 export interface Puzzle {
   id: string;

@@ -2,12 +2,8 @@
  * Turn loop and movement for LocalizeQuest.
  * Pure TypeScript, no DOM.
  */
-import {
-  GameState,
-  Floor,
-  MAX_FLOOR,
-  createFloor,
-} from './state';
+import type { GameState, Floor } from './state.ts';
+import { MAX_FLOOR, createFloor } from './state.ts';
 
 export type Direction = 'up' | 'down' | 'left' | 'right';
 

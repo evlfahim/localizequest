@@ -1,8 +1,8 @@
 export const CORE_VERSION = '0.1.0';
-export * from './state';
-export * from './engine';
-export * from './i18n';
-export * from './encounters';
-export * from './puzzles';
-export * from './shop';
-export * from './history';
+export * from './state.ts';
+export * from './engine.ts';
+export * from './i18n/index.ts';
+export * from './encounters.ts';
+export * from './puzzles.ts';
+export * from './shop.ts';
+export * from './history.ts';

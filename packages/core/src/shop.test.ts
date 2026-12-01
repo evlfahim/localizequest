@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { createGame, translationQuality, translationConsistency } from './state';
-import { SHOP_ITEMS, getShopItem, shopEligibility, buyItem, floorClearBonus } from './shop';
+import { createGame, translationQuality, translationConsistency } from './state.ts';
+import { SHOP_ITEMS, getShopItem, shopEligibility, buyItem, floorClearBonus } from './shop.ts';
 
 function gameWith(quality: number, _consistency: number, gold = 100) {
   let g = createGame();
