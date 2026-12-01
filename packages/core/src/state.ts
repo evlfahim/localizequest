@@ -71,6 +71,7 @@ export function createFloor(index: number, width = 12, height = 10): Floor {
   // shrine, shop, exit markers
   tiles[Math.floor(height / 2)][Math.floor(width / 2)] = 2;
   tiles[height - 2][width - 2] = 4;
+  tiles[2][width - 3] = 3;
   return { index, width, height, tiles };
 }
 
