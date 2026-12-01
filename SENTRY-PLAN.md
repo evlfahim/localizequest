@@ -29,7 +29,7 @@ Core logic lives in packages/core (pure TypeScript, no DOM); the browser UI is a
 - [x] 1. Scaffold project: npm init, install typescript, vite, vitest; add tsconfig.json and package.json scripts (dev, build, test)
 - [x] 2. Write core types and a minimal game state (player, floor, gold, relics) in packages/core/src/state.ts
 - [x] 3. Implement turn loop and movement in packages/core/src/engine.ts with unit tests (vitest)
-- [ ] 4. Add localization pack loader: load languages from packages/core/src/i18n/ (JSON packs), with a fallback to English
+- [x] 4. Add localization pack loader: load languages from packages/core/src/i18n/ (JSON packs), with a fallback to English
 - [ ] 5. Implement translation encounters: present a text snippet and 3-4 translation strategies; apply economy/reward effects per choice
 - [ ] 6. Add localization puzzles: rooms with inscription-matching tasks; verify against the chosen register
 - [ ] 7. Add shop and relic rewards tied to translation quality and consistency

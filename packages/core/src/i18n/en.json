@@ -1,0 +1,18 @@
+{
+  "ui.title": "LocalizeQuest",
+  "ui.floor": "Floor {n}",
+  "ui.gold": "Gold: {n}",
+  "ui.hp": "HP: {n}/{max}",
+  "ui.relics": "Relics: {n}",
+  "ui.score": "Translation quality: {n}",
+  "encounter.sign": "A weathered sign reads:",
+  "encounter.shrine": "The shrine whispers:",
+  "encounter.enemy": "The guardian says:",
+  "strategy.literal": "Literal",
+  "strategy.idiomatic": "Idiomatic",
+  "strategy.poetic": "Poetic",
+  "strategy.machine": "Machine",
+  "puzzle.register": "Match the register of the inscription.",
+  "shop.greeting": "Welcome, traveler.",
+  "shop.buy": "Buy"
+}

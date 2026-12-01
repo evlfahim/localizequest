@@ -1,0 +1,18 @@
+{
+  "ui.title": "LocalizeQuest",
+  "ui.floor": "Étage {n}",
+  "ui.gold": "Or: {n}",
+  "ui.hp": "PV: {n}/{max}",
+  "ui.relics": "Reliques: {n}",
+  "ui.score": "Qualité de traduction: {n}",
+  "encounter.sign": "Une pancarte usée dit:",
+  "encounter.shrine": "Le sanctuaire murmure:",
+  "encounter.enemy": "Le gardien dit:",
+  "strategy.literal": "Littéral",
+  "strategy.idiomatic": "Idiomatique",
+  "strategy.poetic": "Poétique",
+  "strategy.machine": "Machine",
+  "puzzle.register": "Adaptez le registre de l'inscription.",
+  "shop.greeting": "Bienvenue, voyageur.",
+  "shop.buy": "Acheter"
+}

@@ -1,0 +1,18 @@
+{
+  "ui.title": "LocalizeQuest",
+  "ui.floor": "第 {n} 层",
+  "ui.gold": "金币: {n}",
+  "ui.hp": "生命: {n}/{max}",
+  "ui.relics": "遗物: {n}",
+  "ui.score": "翻译质量: {n}",
+  "encounter.sign": "一块风化的标牌写着:",
+  "encounter.shrine": "神殿低语:",
+  "encounter.enemy": "守卫说:",
+  "strategy.literal": "直译",
+  "strategy.idiomatic": "意译",
+  "strategy.poetic": "诗意",
+  "strategy.machine": "机器",
+  "puzzle.register": "匹配铭文的语体。",
+  "shop.greeting": "欢迎，旅人。",
+  "shop.buy": "购买"
+}

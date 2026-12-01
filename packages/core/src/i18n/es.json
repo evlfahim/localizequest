@@ -1,0 +1,18 @@
+{
+  "ui.title": "LocalizeQuest",
+  "ui.floor": "Piso {n}",
+  "ui.gold": "Oro: {n}",
+  "ui.hp": "PV: {n}/{max}",
+  "ui.relics": "Reliquias: {n}",
+  "ui.score": "Calidad de traducción: {n}",
+  "encounter.sign": "Un letrero desgastado dice:",
+  "encounter.shrine": "El santuario susurra:",
+  "encounter.enemy": "El guardián dice:",
+  "strategy.literal": "Literal",
+  "strategy.idiomatic": "Idiomático",
+  "strategy.poetic": "Poético",
+  "strategy.machine": "Máquina",
+  "puzzle.register": "Adapta el registro de la inscripción.",
+  "shop.greeting": "Bienvenido, viajero.",
+  "shop.buy": "Comprar"
+}

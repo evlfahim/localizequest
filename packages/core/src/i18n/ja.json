@@ -1,0 +1,18 @@
+{
+  "ui.title": "LocalizeQuest",
+  "ui.floor": "フロア {n}",
+  "ui.gold": "ゴールド: {n}",
+  "ui.hp": "HP: {n}/{max}",
+  "ui.relics": "レリック: {n}",
+  "ui.score": "翻訳品質: {n}",
+  "encounter.sign": "風化した標識には書かれている:",
+  "encounter.shrine": "神殿がささやく:",
+  "encounter.enemy": "番人が言う:",
+  "strategy.literal": "直訳",
+  "strategy.idiomatic": "慣用表現",
+  "strategy.poetic": "詩的",
+  "strategy.machine": "機械翻訳",
+  "puzzle.register": "碑文の文体に合わせよ。",
+  "shop.greeting": "ようこそ、旅人。",
+  "shop.buy": "購入"
+}
