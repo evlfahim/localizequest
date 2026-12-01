@@ -5,6 +5,7 @@ import {
   puzzlesForFloor, verifyPuzzle,
   SHOP_ITEMS, shopEligibility, buyItem, floorClearBonus,
   t, isSupportedLanguage, SUPPORTED_LANGUAGES,
+  summarizeRun, saveRun, loadHistory, clearHistory,
   type GameState, type LanguageCode, type TranslationStrategy, type Direction,
 } from '../packages/core/src/index';
 
@@ -25,6 +26,7 @@ interface UIState {
   seenEncounters: Set<string>;
   shopVisited: Set<number>;
   floorBonusGiven: Set<number>;
+  savedRunId: string | null;
 }
 
 let ui: UIState = freshUI('en');
@@ -38,7 +40,22 @@ function freshUI(lang: LanguageCode): UIState {
     seenEncounters: new Set(),
     shopVisited: new Set(),
     floorBonusGiven: new Set(),
+    savedRunId: null,
   };
+}
+
+function storage(): Storage | null {
+  try { return typeof localStorage !== 'undefined' ? localStorage : null; } catch { return null; }
+}
+
+function maybeSaveRun() {
+  const g = ui.game;
+  if (!g.over || ui.savedRunId) return;
+  const st = storage();
+  if (!st) return;
+  const rec = summarizeRun(g);
+  saveRun(st, rec);
+  ui.savedRunId = rec.id;
 }
 
 function pushLog(msg: string) {
@@ -68,6 +85,7 @@ function maybeOpenFloorEncounter() {
 }
 
 function render() {
+  maybeSaveRun();
   const g = ui.game;
   const q = translationQuality(g);
   const c = translationConsistency(g);
@@ -123,6 +141,7 @@ function render() {
       <div>
         <div class="panel"><h2>${t(lang(), 'ui.relics', { n: g.relics.length })}</h2><div class="relics">${relics}</div></div>
         <div class="panel"><h2>Log</h2><div class="log">${log}</div></div>
+        <div class="panel"><h2>History</h2><div class="history">${renderHistory()}</div></div>
         <div class="panel"><h2>Controls</h2><div class="subtitle"><span class="kbd">↑↓←→</span>/<span class="kbd">WASD</span> move · <span class="kbd">1-4</span> choose · <span class="kbd">Esc</span> close</div></div>
       </div>
     </div>
@@ -149,9 +168,23 @@ function render() {
   document.querySelectorAll<HTMLButtonElement>('[data-shop]').forEach((btn) => {
     btn.addEventListener('click', () => handleShopBuy(btn.dataset.shop!));
   });
+  document.getElementById('clear-history')?.addEventListener('click', () => {
+    const st = storage();
+    if (st) clearHistory(st);
+    render();
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-close]').forEach((btn) => {
     btn.addEventListener('click', () => { ui.modal = null; render(); });
   });
+}
+
+function renderHistory(): string {
+  const st = storage();
+  if (!st) return '<span class="subtitle">Storage unavailable.</span>';
+  const h = loadHistory(st);
+  if (h.length === 0) return '<span class="subtitle">No runs yet.</span>';
+  const rows = h.slice(0, 8).map((r) => `<div class="history-row"><span>${r.outcome === 'victory' ? '★' : '·'} ${r.date.slice(0, 10)} · ${r.language.toUpperCase()}</span><span>score ${r.score} · q${r.quality.toFixed(2)} · c${r.consistency.toFixed(2)}</span></div>`).join('');
+  return `${rows}<button class="lang-select" id="clear-history" style="margin-top:8px">Clear history</button>`;
 }
 
 function renderModal(): string {

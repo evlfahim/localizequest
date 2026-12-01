@@ -5,3 +5,4 @@ export * from './i18n';
 export * from './encounters';
 export * from './puzzles';
 export * from './shop';
+export * from './history';

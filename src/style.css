@@ -126,3 +126,5 @@ h1 { font-size: 1.6rem; margin: 0; color: var(--accent); letter-spacing: 0.5px; 
 .over-banner h2 { color: var(--accent); font-size: 1.4rem; margin: 0 0 8px; }
 
 .kbd { background: var(--panel-2); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.75rem; }
+.history { display: flex; flex-direction: column; gap: 6px; font-size: 0.8rem; }
+.history-row { display: flex; justify-content: space-between; gap: 8px; padding: 4px 6px; background: rgba(255,255,255,0.04); border-radius: 6px; }
