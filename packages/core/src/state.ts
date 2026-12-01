@@ -37,6 +37,8 @@ export interface RunStats {
   translations: number;
   qualitySum: number;
   relicsFound: number;
+  /** per-translation quality scores, in order */
+  qualityHistory: number[];
 }
 
 export interface GameState {
@@ -78,7 +80,7 @@ export function createGame(language: LanguageCode = 'en'): GameState {
     floor: createFloor(1),
     relics: [],
     language,
-    stats: { turns: 0, translations: 0, qualitySum: 0, relicsFound: 0 },
+    stats: { turns: 0, translations: 0, qualitySum: 0, relicsFound: 0, qualityHistory: [] },
     over: false,
     outcome: 'ongoing',
   };
@@ -96,4 +98,16 @@ export function addRelic(state: GameState, relic: Relic): GameState {
 export function translationQuality(state: GameState): number {
   if (state.stats.translations === 0) return 0;
   return state.stats.qualitySum / state.stats.translations;
+}
+
+/**
+ * Consistency of translation quality: 1 = perfectly uniform, 0 = wildly varying.
+ * Based on the standard deviation of per-translation quality scores.
+ */
+export function translationConsistency(state: GameState): number {
+  const h = state.stats.qualityHistory;
+  if (h.length < 2) return h.length === 1 ? 1 : 0;
+  const mean = h.reduce((a, b) => a + b, 0) / h.length;
+  const variance = h.reduce((a, b) => a + (b - mean) ** 2, 0) / h.length;
+  return Math.max(0, 1 - Math.sqrt(variance));
 }

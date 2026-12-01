@@ -101,6 +101,7 @@ export function verifyPuzzle(state: GameState, puzzleId: string, strategy: Trans
       ...state.stats,
       translations: state.stats.translations + 1,
       qualitySum: state.stats.qualitySum + (success ? puzzle.reward.quality : 0.1),
+      qualityHistory: [...state.stats.qualityHistory, success ? puzzle.reward.quality : 0.1],
     },
   };
 

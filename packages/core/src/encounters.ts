@@ -94,6 +94,7 @@ export function applyTranslation(state: GameState, encounterId: string, strategy
       ...state.stats,
       translations: state.stats.translations + 1,
       qualitySum: state.stats.qualitySum + choice.quality,
+      qualityHistory: [...state.stats.qualityHistory, choice.quality],
     },
   };
   if (choice.relic) {
