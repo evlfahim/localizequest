@@ -3,3 +3,4 @@ export * from './state';
 export * from './engine';
 export * from './i18n';
 export * from './encounters';
+export * from './puzzles';
