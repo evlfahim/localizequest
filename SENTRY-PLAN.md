@@ -36,4 +36,4 @@ Core logic lives in packages/core (pure TypeScript, no DOM); the browser UI is a
 - [x] 8. Build the browser UI shell (Vite + vanilla TS) rendering the core state; wire keyboard input to engine actions
 - [x] 9. Add run-history and translation-quality scoring; persist via localStorage
 - [x] 10. Add a headless CLI runner (node) that plays a scripted run and prints the score
-- [ ] 11. Write README with how to run locally (npm run dev), how to test (npm test), and how to wrap the core as a plugin (import packages/core, register plugin manifest)
+- [x] 11. Write README with how to run locally (npm run dev), how to test (npm test), and how to wrap the core as a plugin (import packages/core, register plugin manifest)

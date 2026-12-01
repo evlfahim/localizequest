@@ -6,3 +6,4 @@ export * from './encounters.ts';
 export * from './puzzles.ts';
 export * from './shop.ts';
 export * from './history.ts';
+export * from './plugin.ts';
